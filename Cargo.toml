@@ -1,0 +1,6 @@
+[package]
+name = "boj-solve"
+edition = "2024"
+version = "0.1.0"
+
+[dependencies]
